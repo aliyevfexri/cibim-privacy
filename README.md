@@ -1,0 +1,81 @@
+# Cibim privacy policy
+
+*Effective 12 November 2026.* [Azərbaycanca](az.md)
+
+Cibim is an app for keeping track of a household's spending and income. It is made by Fakhri Aliyev, an independent
+developer. This page explains what Cibim does with your information. The short version: everything you enter stays on
+your iPhone, there is no account and no server, and the developer never sees any of it.
+
+## What Cibim does not do
+
+- It has no sign-up, no account and no server of its own. Nothing you enter is sent to the developer.
+- It has no ads, no analytics, no crash reporting and no tracking of any kind, and it contains no third-party code that
+  sends data anywhere.
+- It does not sell, share or rent any information, because it has none to give.
+
+## What Cibim keeps on your iPhone
+
+Everything below is stored only on your device, inside the app's own storage (shared with Cibim's home-screen widgets,
+so they can show your balance and today's spending):
+
+- your entries: amounts, dates, categories, shops, notes, who each expense was for;
+- your accounts (including, if you type them in, a card's last four digits, so a bank message can be matched to the
+  right account), their currencies and the exchange rates you type in, categories, people, debts, loans and payment
+  reminders;
+- photos you choose for people, picked from your photo library;
+- items read from receipts you scan;
+- bank messages you paste in or send from Shortcuts, until you confirm or skip them;
+- your settings, such as theme, language and app lock.
+
+Deleting Cibim deletes all of this from your iPhone.
+
+## Backups
+
+If you turn backups on, Cibim writes a backup file each night to a folder **you pick**, for example a folder in iCloud
+Drive or on your iPhone. Cibim keeps the last seven there. The developer cannot see that folder. If the folder is in
+iCloud Drive, Apple stores the file under [Apple's privacy policy](https://www.apple.com/legal/privacy/). You can turn
+backups off and delete the files at any time.
+
+## The one thing Cibim sends over the internet
+
+When you scan a receipt's QR code or type its fiscal ID, Cibim asks Azerbaijan's tax service
+(`monitoring.e-kassa.gov.az`) for that receipt's picture. The request contains only the fiscal ID, the same request the
+tax service's own website makes. No name, account, amount or anything else about you is sent. What the tax service does
+with requests is covered by its own terms. If you choose to open the receipt on the tax service's website, it opens in
+your browser.
+
+Nothing else in Cibim uses the internet.
+
+## Camera, microphone, speech, Face ID and notifications
+
+Cibim asks for these only when you use the feature that needs them, and you can say no or change your mind in the
+iPhone's Settings at any time.
+
+- **Camera**: to scan a receipt's QR code or take a photo of a receipt. The text is read on your iPhone by Apple's
+  built-in text recognition. Only the items are kept; the photo is not.
+- **Microphone and speech recognition**: when you add an entry by voice, Apple's speech recognition turns what you say
+  into text to fill in the entry. Where your iPhone can do this on the device, it does. Otherwise Apple processes the
+  audio under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Cibim keeps no recording.
+- **Face ID or Touch ID**: when app lock is on. iOS does the check and only tells Cibim whether it passed. Cibim never
+  receives your face or fingerprint data.
+- **Notifications**: reminders you turn on, such as the evening reminder and payment reminders. They are scheduled on
+  your iPhone; nothing is sent to a server.
+
+## Exporting
+
+When you export a CSV file, Cibim creates it on your iPhone and you choose where it goes: a folder, or an app you share
+it with. What happens to it after that depends on where you send it.
+
+## Children
+
+Cibim is not aimed at children and collects no information from anyone.
+
+## Changes
+
+If this policy changes, the new version will be posted on this page with a new date. Since Cibim collects nothing,
+a change could only be about a new feature, and it will say so here first.
+
+## Contact
+
+Questions about this policy can be asked by opening an issue at
+[github.com/aliyevfexri/cibim-privacy/issues](https://github.com/aliyevfexri/cibim-privacy/issues).
