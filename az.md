@@ -28,6 +28,10 @@ bugünkü xərcləri göstərə bilsin deyə, onlarla ortaqdır):
 
 Cibimi silsəniz, bunların hamısı iPhone-unuzdan silinir.
 
+Daha bir şey tətbiqin yaddaşında yox, iPhone-unuzun Keychain-ində saxlanır: Cibimdən ilk dəfə istifadə etdiyiniz
+tarix. O, nə vaxtsa ödənişli funksiyalar əlavə olunsa, Cibimi erkən istifadə edənləri tanımaq üçündür. Bu, yalnız
+tarixdir, heç yerə göndərilmir və Keychain tətbiqdən asılı olmadığı üçün Cibimi silib yenidən quraşdırsanız da qalır.
+
 ## Ehtiyat nüsxələr
 
 Ehtiyat nüsxəni açsanız, Cibim hər gecə **sizin seçdiyiniz** qovluğa, məsələn iCloud Drive-dakı və ya iPhone-dakı

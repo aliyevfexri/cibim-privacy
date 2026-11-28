@@ -29,6 +29,11 @@ so they can show your balance and today's spending):
 
 Deleting Cibim deletes all of this from your iPhone.
 
+One more thing is kept, in your iPhone's Keychain rather than the app's storage: the date you first used Cibim. It
+exists so that people who used Cibim early can be recognised if paid features are ever added. It is a date and nothing
+else, it is never sent anywhere, and because the Keychain outlives an app, it stays if you delete Cibim and install it
+again.
+
 ## Backups
 
 If you turn backups on, Cibim writes a backup file each night to a folder **you pick**, for example a folder in iCloud
