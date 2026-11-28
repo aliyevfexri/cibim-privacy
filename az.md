@@ -78,6 +78,8 @@ vaxt iPhone-un Ayarlarında dəyişə bilərsiniz.
 - **Mikrofon və nitqin tanınması**: əməliyyatı səslə əlavə edəndə Apple-ın nitq tanıma sistemi dediyinizi mətnə
   çevirib əməliyyatı doldurur. iPhone-unuz bunu cihazın özündə edə bilirsə, belə də edir. Əks halda səsi Apple
   [öz məxfilik siyasətinə](https://www.apple.com/legal/privacy/) uyğun emal edir. Cibim heç bir səs yazısı saxlamır.
+  NurAI ilə onun düyməsi vasitəsilə danışanda eyni nitq tanıma sistemi sözlərinizi mətnə çevirir və bu mətn, yazdığınız
+  mesaj kimi, razılıq verdiyiniz AI provayderinə söhbət mesajı olaraq göndərilir.
 - **Face ID və ya Touch ID**: tətbiq kilidi açıq olanda. Yoxlamanı iOS edir və Cibimə yalnız uğurlu olub-olmadığını
   bildirir. Cibim üzünüzün və ya barmaq izinizin məlumatlarını heç vaxt almır.
 - **Bildirişlər**: axşam xatırlatması və ödəniş xatırlatmaları kimi açdığınız xatırlatmalar. Onlar iPhone-unuzda

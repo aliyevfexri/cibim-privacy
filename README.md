@@ -79,7 +79,9 @@ iPhone's Settings at any time.
   built-in text recognition. Only the items are kept; the photo is not.
 - **Microphone and speech recognition**: when you add an entry by voice, Apple's speech recognition turns what you say
   into text to fill in the entry. Where your iPhone can do this on the device, it does. Otherwise Apple processes the
-  audio under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Cibim keeps no recording.
+  audio under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Cibim keeps no recording. When you talk
+  to NurAI through her button, the same speech recognition turns your words into text, and that text is sent to her
+  as a chat message, to the AI provider you agreed to, exactly like a message you type.
 - **Face ID or Touch ID**: when app lock is on. iOS does the check and only tells Cibim whether it passed. Cibim never
   receives your face or fingerprint data.
 - **Notifications**: reminders you turn on, such as the evening reminder and payment reminders. They are scheduled on
