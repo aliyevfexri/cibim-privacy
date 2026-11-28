@@ -69,8 +69,8 @@ ya açarları istənilən vaxt Ayarlar > NurAI bölməsində söndürə və ya s
 ### Azərbaycan dilini süni intellektlə eşitmək (yalnız açsanız)
 
 iPhone-un öz nitq tanıması Azərbaycan dilini bilmir. Ayarlar > NurAI bölməsində **Azərbaycan dilini süni intellektlə
-eşit** seçimini açıb göndərilənlərə razılıq versəniz, Azərbaycan dilində hər səsli qeyd edəndə Cibim həmin bir cümləni
-yazır və qısa səs yazısını mətnə çevrilmək üçün iPhone-dan birbaşa, **öz** API açarınızla, seçdiyiniz provayderə
+eşit** seçimini açıb göndərilənlərə razılıq versəniz, Azərbaycan dilində hər danışanda (qeyd əlavə edəndə və ya NurAI ilə
+danışanda) Cibim dediyinizi yazır və qısa səs yazısını mətnə çevrilmək üçün iPhone-dan birbaşa, **öz** API açarınızla, seçdiyiniz provayderə
 göndərir: Google (Gemini, `generativelanguage.googleapis.com`) və ya OpenAI (`api.openai.com`). Adlar düzgün yazılsın
 deyə hesab, mağaza, kateqoriya və şəxs adlarınız da onunla gedir. Cibim səs yazısını saxlamır: cavab gələn kimi və ya
 cəhd alınmayanda fayl iPhone-unuzdan silinir, tərtibatçı isə onu heç vaxt almır. Provayder səs yazısını öz məxfilik
@@ -92,6 +92,8 @@ vaxt iPhone-un Ayarlarında dəyişə bilərsiniz.
 - **Mikrofon və nitqin tanınması**: əməliyyatı səslə əlavə edəndə Apple-ın nitq tanıma sistemi dediyinizi mətnə
   çevirib əməliyyatı doldurur. iPhone-unuz bunu cihazın özündə edə bilirsə, belə də edir. Əks halda səsi Apple
   [öz məxfilik siyasətinə](https://www.apple.com/legal/privacy/) uyğun emal edir. Cibim heç bir səs yazısı saxlamır.
+  NurAI ilə onun düyməsi vasitəsilə danışanda eyni nitq tanıma sistemi sözlərinizi mətnə çevirir və bu mətn, yazdığınız
+  mesaj kimi, razılıq verdiyiniz AI provayderinə söhbət mesajı olaraq göndərilir.
   Yalnız Azərbaycan dilini süni intellektlə eşitməyi (yuxarıda) açsanız, cümlə yazılır, seçdiyiniz provayderə
   göndərilir və silinir.
 - **Face ID və ya Touch ID**: tətbiq kilidi açıq olanda. Yoxlamanı iOS edir və Cibimə yalnız uğurlu olub-olmadığını
