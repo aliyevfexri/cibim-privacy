@@ -45,9 +45,9 @@ göndərdiyi sorğunun eynisi. Adınız, hesabınız, məbləğ və ya sizinlə 
 sorğularla nə etdiyi onun öz şərtləri ilə tənzimlənir. Qəbzi vergi xidmətinin saytında açmağı seçsəniz, o, brauzerinizdə
 açılır.
 
-### Mühasib Nuray (yalnız onu qursanız)
+### Mühasib NurAI (yalnız onu qursanız)
 
-Nuray xərcləriniz barədə hesabatlar yazan və suallarınıza cavab verən istəyə bağlı köməkçidir. O, yalnız Anthropic
+NurAI xərcləriniz barədə hesabatlar yazan və suallarınıza cavab verən istəyə bağlı köməkçidir. O, yalnız Anthropic
 (Claude), OpenAI (ChatGPT) və ya Google (Gemini) xidmətindən **öz** API açarınızı yapışdırdıqdan və göndərdiklərinə
 razılıq verdikdən sonra işləyir. Bundan sonra ondan nəsə soruşanda və ya o, hesabat yazanda Cibim məlumatlarınızın
 xülasəsini iPhone-dan birbaşa seçdiyiniz modelin provayderinə (`api.anthropic.com`, `api.openai.com` və ya
@@ -60,7 +60,7 @@ Tərtibatçı bunların heç birini almır. Hər provayder onları öz məxfilik
 ([Anthropic](https://www.anthropic.com/legal/privacy), [OpenAI](https://openai.com/policies/privacy-policy),
 [Google](https://policies.google.com/privacy)); onların API şərtlərinə görə API məlumatları ilə model öyrədilmir
 (Google-da ödənişli açarla). Açarlar iPhone-unuzun Keychain-ində qalır və heç vaxt ehtiyat nüsxəyə düşmür. Göndərməni və
-ya açarları istənilən vaxt Ayarlar > Nuray bölməsində söndürə və ya silə bilərsiniz.
+ya açarları istənilən vaxt Ayarlar > NurAI bölməsində söndürə və ya silə bilərsiniz.
 
 Cibimdə başqa heç nə internetdən istifadə etmir.
 

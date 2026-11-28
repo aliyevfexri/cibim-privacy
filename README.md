@@ -46,9 +46,9 @@ tax service's own website makes. No name, account, amount or anything else about
 with requests is covered by its own terms. If you choose to open the receipt on the tax service's website, it opens in
 your browser.
 
-### Nurai, the accountant (only if you set her up)
+### NurAI, the accountant (only if you set her up)
 
-Nurai is an optional assistant that writes reports about your spending and answers questions about it. She works only
+NurAI is an optional assistant that writes reports about your spending and answers questions about it. She works only
 after you paste in **your own** API key from Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) and agree to what
 she sends. Then, each time you ask her something or she writes a report, Cibim sends a summary of your data straight
 from your iPhone to the provider whose model you picked (`api.anthropic.com`, `api.openai.com` or
@@ -61,7 +61,7 @@ privacy policy and API terms ([Anthropic](https://www.anthropic.com/legal/privac
 [OpenAI](https://openai.com/policies/privacy-policy), [Google](https://policies.google.com/privacy)); their API terms
 say API data is not used to train their models (for Google, on a paid key). Keys stay in your iPhone's Keychain and are
 never in a backup. You can turn sending off, or
-remove the key, in Settings > Nurai at any time.
+remove the key, in Settings > NurAI at any time.
 
 Nothing else in Cibim uses the internet.
 
