@@ -66,6 +66,20 @@ Tərtibatçı bunların heç birini almır. Hər provayder onları öz məxfilik
 (Google-da ödənişli açarla). Açarlar iPhone-unuzun Keychain-ində qalır və heç vaxt ehtiyat nüsxəyə düşmür. Göndərməni və
 ya açarları istənilən vaxt Ayarlar > NurAI bölməsində söndürə və ya silə bilərsiniz.
 
+### Azərbaycan dilini süni intellektlə eşitmək (yalnız açsanız)
+
+iPhone-un öz nitq tanıması Azərbaycan dilini bilmir. Ayarlar > NurAI bölməsində **Azərbaycan dilini süni intellektlə
+eşit** seçimini açıb göndərilənlərə razılıq versəniz, Azərbaycan dilində hər danışanda (qeyd əlavə edəndə və ya NurAI ilə
+danışanda) Cibim dediyinizi yazır və qısa səs yazısını mətnə çevrilmək üçün iPhone-dan birbaşa, **öz** API açarınızla, seçdiyiniz provayderə
+göndərir: Google (Gemini, `generativelanguage.googleapis.com`) və ya OpenAI (`api.openai.com`). Adlar düzgün yazılsın
+deyə hesab, mağaza, kateqoriya və şəxs adlarınız da onunla gedir. Cibim səs yazısını saxlamır: cavab gələn kimi və ya
+cəhd alınmayanda fayl iPhone-unuzdan silinir, tərtibatçı isə onu heç vaxt almır. Provayder səs yazısını öz məxfilik
+siyasəti və API şərtlərinə uyğun emal edir ([Google](https://policies.google.com/privacy),
+[OpenAI](https://openai.com/policies/privacy-policy)); bu şərtlər göndərilənləri məhdud müddət saxlamağa icazə verir,
+API məlumatları ilə isə model öyrədilmir (Google-da ödənişli açarla). Bu seçim siz açana qədər bağlıdır, ilk səs yazısı
+göndərilməzdən əvvəl və o biri provayderi seçəndə yenidən soruşur və istənilən vaxt söndürülə bilər. Claude-a
+(Anthropic) heç vaxt səs yazısı göndərilmir.
+
 Cibimdə başqa heç nə internetdən istifadə etmir.
 
 ## Kamera, mikrofon, nitq, Face ID və bildirişlər
@@ -80,6 +94,8 @@ vaxt iPhone-un Ayarlarında dəyişə bilərsiniz.
   [öz məxfilik siyasətinə](https://www.apple.com/legal/privacy/) uyğun emal edir. Cibim heç bir səs yazısı saxlamır.
   NurAI ilə onun düyməsi vasitəsilə danışanda eyni nitq tanıma sistemi sözlərinizi mətnə çevirir və bu mətn, yazdığınız
   mesaj kimi, razılıq verdiyiniz AI provayderinə söhbət mesajı olaraq göndərilir.
+  Yalnız Azərbaycan dilini süni intellektlə eşitməyi (yuxarıda) açsanız, cümlə yazılır, seçdiyiniz provayderə
+  göndərilir və silinir.
 - **Face ID və ya Touch ID**: tətbiq kilidi açıq olanda. Yoxlamanı iOS edir və Cibimə yalnız uğurlu olub-olmadığını
   bildirir. Cibim üzünüzün və ya barmaq izinizin məlumatlarını heç vaxt almır.
 - **Bildirişlər**: axşam xatırlatması və ödəniş xatırlatmaları kimi açdığınız xatırlatmalar. Onlar iPhone-unuzda
