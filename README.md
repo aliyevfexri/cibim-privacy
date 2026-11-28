@@ -68,6 +68,20 @@ say API data is not used to train their models (for Google, on a paid key). Keys
 never in a backup. You can turn sending off, or
 remove the key, in Settings > NurAI at any time.
 
+### Hearing Azerbaijani with AI (only if you turn it on)
+
+The iPhone's own speech recognition has no Azerbaijani. If you turn on **Hear Azerbaijani with AI** in Settings > NurAI
+and agree to what it sends, then each time you speak an entry in Azerbaijani, Cibim records that one sentence and sends
+the short recording straight from your iPhone to Google (Gemini, `generativelanguage.googleapis.com`) or OpenAI
+(`api.openai.com`), whichever you picked, under **your own** API key, to be written out as text. The names of your
+accounts, shops, categories and people go with it, so they are spelled right. Cibim does not keep the recording: the
+file is deleted from your iPhone as soon as the answer comes back, or the attempt fails, and the developer never
+receives it. The provider handles the recording under its own privacy policy and API terms
+([Google](https://policies.google.com/privacy), [OpenAI](https://openai.com/policies/privacy-policy)), which allow it
+to keep what is sent for a limited time; their API terms say API data is not used to train their models (for Google, on
+a paid key). It is off until you turn it on, asks before the first recording is sent and again if you pick the other
+provider, and can be turned off at any time. Claude (Anthropic) is never sent a recording.
+
 Nothing else in Cibim uses the internet.
 
 ## Camera, microphone, speech, Face ID and notifications
@@ -79,7 +93,8 @@ iPhone's Settings at any time.
   built-in text recognition. Only the items are kept; the photo is not.
 - **Microphone and speech recognition**: when you add an entry by voice, Apple's speech recognition turns what you say
   into text to fill in the entry. Where your iPhone can do this on the device, it does. Otherwise Apple processes the
-  audio under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Cibim keeps no recording.
+  audio under [Apple's privacy policy](https://www.apple.com/legal/privacy/). Cibim keeps no recording. Only if you
+  turn on Hear Azerbaijani with AI (above) is a sentence recorded, sent to the provider you picked and deleted.
 - **Face ID or Touch ID**: when app lock is on. iOS does the check and only tells Cibim whether it passed. Cibim never
   receives your face or fingerprint data.
 - **Notifications**: reminders you turn on, such as the evening reminder and payment reminders. They are scheduled on
