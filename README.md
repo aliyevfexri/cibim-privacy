@@ -1,6 +1,6 @@
 # Cibim privacy policy
 
-*Effective 12 November 2026.* [Azərbaycanca](az.md)
+*Effective 28 November 2026.* [Azərbaycanca](az.md)
 
 Cibim is an app for keeping track of a household's spending and income. It is made by Fakhri Aliyev, an independent
 developer. This page explains what Cibim does with your information. The short version: everything you enter stays on
@@ -36,13 +36,32 @@ Drive or on your iPhone. Cibim keeps the last seven there. The developer cannot 
 iCloud Drive, Apple stores the file under [Apple's privacy policy](https://www.apple.com/legal/privacy/). You can turn
 backups off and delete the files at any time.
 
-## The one thing Cibim sends over the internet
+## What Cibim sends over the internet
+
+### Receipts
 
 When you scan a receipt's QR code or type its fiscal ID, Cibim asks Azerbaijan's tax service
 (`monitoring.e-kassa.gov.az`) for that receipt's picture. The request contains only the fiscal ID, the same request the
 tax service's own website makes. No name, account, amount or anything else about you is sent. What the tax service does
 with requests is covered by its own terms. If you choose to open the receipt on the tax service's website, it opens in
 your browser.
+
+### Nurai, the accountant (only if you set her up)
+
+Nurai is an optional assistant that writes reports about your spending and answers questions about it. She works only
+after you paste in **your own** API key from Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) and agree to what
+she sends. Then, each time you ask her something or she writes a report, Cibim sends a summary of your data straight
+from your iPhone to the provider whose model you picked (`api.anthropic.com`, `api.openai.com` or
+`generativelanguage.googleapis.com`), under your own account there: balances, planned payments, debts and loans, spending by
+category for the last six months, the last 60 days of entries (amount, date, shop, category, account, who it was for,
+labels and notes), items from scanned receipts, what you asked her to remember, and the chat. If you also turn on her helper, receipt
+photos you scan and voice sentences the phone misheard are sent to the helper's provider to be read. Bank messages,
+card digits and backups are never sent. The developer receives none of it. Each provider handles it under its own
+privacy policy and API terms ([Anthropic](https://www.anthropic.com/legal/privacy),
+[OpenAI](https://openai.com/policies/privacy-policy), [Google](https://policies.google.com/privacy)); their API terms
+say API data is not used to train their models (for Google, on a paid key). Keys stay in your iPhone's Keychain and are
+never in a backup. You can turn sending off, or
+remove the key, in Settings > Nurai at any time.
 
 Nothing else in Cibim uses the internet.
 
