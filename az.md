@@ -1,6 +1,6 @@
 # Cibim məxfilik siyasəti
 
-*28 noyabr 2026-cı ildən qüvvədədir.* [English](README.md)
+*29 noyabr 2026-cı ildən qüvvədədir.* [English](README.md)
 
 Cibim ailənin xərclərini və gəlirlərini izləmək üçün tətbiqdir. Onu müstəqil tərtibatçı Fakhri Aliyev hazırlayıb. Bu
 səhifə Cibimin məlumatlarınızla nə etdiyini izah edir. Qısaca: daxil etdiyiniz hər şey iPhone-unuzda qalır, nə hesab,
@@ -59,7 +59,11 @@ xülasəsini iPhone-dan birbaşa seçdiyiniz modelin provayderinə (`api.anthrop
 kreditlər, son altı ayın kateqoriyalar üzrə xərcləri, son 60 günün qeydləri (məbləğ, tarix, mağaza, kateqoriya, hesab,
 kim üçün olduğu, etiketlər və qeydlər), skan edilmiş çeklərin məhsulları, yadda saxlamağı xahiş etdikləriniz və
 söhbət. Onun köməkçisini də açsanız, skan etdiyiniz çek şəkilləri və telefonun səhv eşitdiyi səsli cümlələr oxunmaq
-üçün köməkçinin provayderinə göndərilir. Bank mesajları, kart rəqəmləri və ehtiyat nüsxələr heç vaxt göndərilmir.
+üçün köməkçinin provayderinə göndərilir. **NurAI ilə ağıllı təxmin** açıqdırsa (Ayarlar > Tez əlavə və şablonlar) və
+köməkçi qurulubsa, adi seçimləri hələ aydın olmayan kateqoriyanı seçəndə kateqoriya, indiyədək yazılan mağaza və məbləğ,
+həmçinin həmin kateqoriya üçün son seçimləriniz (alt kateqoriyalar, kimin üçün olduğu, etiketlər və mağazalar, adları ilə)
+köməkçinin provayderinə göndərilir ki, qeydin kimin üçün olduğunu və etiketlərini təxmin etsin; Cibim-in tanımadığı çek sətirləri üçün isə mağaza və həmin sətirlərin adları göndərilir ki, onların nə olduğunu təklif etsin. Adi seçimlərinizin NurAI-sız
+öyrənilməsi yalnız iPhone-unuzda baş verir və heç nə göndərmir. Bank mesajları, kart rəqəmləri və ehtiyat nüsxələr heç vaxt göndərilmir.
 Tərtibatçı bunların heç birini almır. Hər provayder onları öz məxfilik siyasəti və API şərtlərinə uyğun emal edir
 ([Anthropic](https://www.anthropic.com/legal/privacy), [OpenAI](https://openai.com/policies/privacy-policy),
 [Google](https://policies.google.com/privacy)); onların API şərtlərinə görə API məlumatları ilə model öyrədilmir
