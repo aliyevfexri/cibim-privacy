@@ -1,6 +1,6 @@
 # Cibim məxfilik siyasəti
 
-*29 noyabr 2026-cı ildən qüvvədədir.* [English](README.md)
+*2 dekabr 2026-cı ildən qüvvədədir.* [English](README.md)
 
 Cibim ailənin xərclərini və gəlirlərini izləmək üçün tətbiqdir. Onu müstəqil tərtibatçı Fakhri Aliyev hazırlayıb. Bu
 səhifə Cibimin məlumatlarınızla nə etdiyini izah edir. Qısaca: daxil etdiyiniz hər şey iPhone-unuzda qalır, nə hesab,
@@ -57,7 +57,8 @@ razılıq verdikdən sonra işləyir. Bundan sonra ondan nəsə soruşanda və y
 xülasəsini iPhone-dan birbaşa seçdiyiniz modelin provayderinə (`api.anthropic.com`, `api.openai.com` və ya
 `generativelanguage.googleapis.com`), oradakı öz hesabınızla göndərir: balanslar, planlaşdırılmış ödənişlər, borclar və
 kreditlər, son altı ayın kateqoriyalar üzrə xərcləri, son 60 günün qeydləri (məbləğ, tarix, mağaza, kateqoriya, hesab,
-kim üçün olduğu, etiketlər və qeydlər), skan edilmiş çeklərin məhsulları, yadda saxlamağı xahiş etdikləriniz və
+kim üçün olduğu, etiketlər və qeydlər), təsdiq gözləyən və vergi və ya komissiyası olan, yaxud planlaşdırılmış ödənişə və
+ya borcun qaytarılmasına oxşayan bank ödənişlərinin adı və məbləği, Cibim-in tanımağı öyrəndiyi ödənişlər, skan edilmiş çeklərin məhsulları, yadda saxlamağı xahiş etdikləriniz və
 söhbət. Onun köməkçisini də açsanız, skan etdiyiniz çek şəkilləri və telefonun səhv eşitdiyi səsli cümlələr oxunmaq
 üçün köməkçinin provayderinə göndərilir. **NurAI ilə ağıllı təxmin** açıqdırsa (Ayarlar > Tez əlavə və şablonlar) və
 köməkçi qurulubsa, adi seçimləri hələ aydın olmayan kateqoriyanı seçəndə kateqoriya, indiyədək yazılan mağaza və məbləğ,
