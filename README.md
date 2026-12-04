@@ -1,6 +1,6 @@
 # Cibim privacy policy
 
-*Effective 2 December 2026.* [Azərbaycanca](az.md)
+*Effective 4 December 2026.* [Azərbaycanca](az.md)
 
 Cibim is an app for keeping track of a household's spending and income. It is made by Fakhri Aliyev, an independent
 developer. This page explains what Cibim does with your information. The short version: everything you enter stays on
@@ -57,7 +57,8 @@ NurAI is an optional assistant that writes reports about your spending and answe
 after you paste in **your own** API key from Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) and agree to what
 she sends. Then, each time you ask her something or she writes a report, Cibim sends a summary of your data straight
 from your iPhone to the provider whose model you picked (`api.anthropic.com`, `api.openai.com` or
-`generativelanguage.googleapis.com`), under your own account there: balances, planned payments, debts and loans, spending by
+`generativelanguage.googleapis.com`), under your own account there: balances, planned payments, debts and loans, your budgets (each one's categories, limit,
+what was spent and the alerts set), spending by
 category for the last six months, the last 60 days of entries (amount, date, shop, category, account, who it was for,
 labels and notes), the name and amount of bank payments waiting to be confirmed that hold a tax or commission or look like a
 planned payment or debt being paid, the payments Cibim has learned to recognise, items from scanned receipts, what you asked her to remember, and the chat. If you also turn on her helper, receipt
