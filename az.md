@@ -1,6 +1,6 @@
 # Cibim məxfilik siyasəti
 
-*4 dekabr 2026-cı ildən qüvvədədir.* [English](README.md)
+*5 dekabr 2026-cı ildən qüvvədədir.* [English](README.md)
 
 Cibim ailənin xərclərini və gəlirlərini izləmək üçün tətbiqdir. Onu müstəqil tərtibatçı Fakhri Aliyev hazırlayıb. Bu
 səhifə Cibimin məlumatlarınızla nə etdiyini izah edir. Qısaca: daxil etdiyiniz hər şey iPhone-unuzda qalır, nə hesab,
@@ -51,6 +51,8 @@ açılır.
 
 ### Mühasib NurAI (yalnız onu qursanız)
 
+**Hazırda App Store versiyasında yoxdur.** App Store-dakı versiyada NurAI-ın süni intellekt funksiyaları və Azərbaycan dilini süni intellektlə eşitmək söndürülüb: API açarı əlavə etmək olmur və süni intellekt provayderinə heç nə göndərilmir. Onun səhifəsində yalnız iPhone-unuzun özünün hesabladıqları görünür. Bu bölmənin qalanı onlar qayıdanda necə işləyəcəklərini təsvir edir.
+
 NurAI xərcləriniz barədə hesabatlar yazan və suallarınıza cavab verən istəyə bağlı köməkçidir. O, yalnız Anthropic
 (Claude), OpenAI (ChatGPT) və ya Google (Gemini) xidmətindən **öz** API açarınızı yapışdırdıqdan və göndərdiklərinə
 razılıq verdikdən sonra işləyir. Bundan sonra ondan nəsə soruşanda və ya o, hesabat yazanda Cibim məlumatlarınızın
@@ -72,6 +74,8 @@ Tərtibatçı bunların heç birini almır. Hər provayder onları öz məxfilik
 ya açarları istənilən vaxt Ayarlar > NurAI bölməsində söndürə və ya silə bilərsiniz.
 
 ### Azərbaycan dilini süni intellektlə eşitmək (yalnız açsanız)
+
+Hazırda App Store versiyasında yoxdur (yuxarıda NurAI bölməsinə baxın).
 
 iPhone-un öz nitq tanıması Azərbaycan dilini bilmir. Ayarlar > NurAI bölməsində **Azərbaycan dilini süni intellektlə
 eşit** seçimini açıb göndərilənlərə razılıq versəniz, Azərbaycan dilində hər danışanda (qeyd əlavə edəndə və ya NurAI ilə

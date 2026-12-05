@@ -1,6 +1,6 @@
 # Cibim privacy policy
 
-*Effective 4 December 2026.* [Azərbaycanca](az.md)
+*Effective 5 December 2026.* [Azərbaycanca](az.md)
 
 Cibim is an app for keeping track of a household's spending and income. It is made by Fakhri Aliyev, an independent
 developer. This page explains what Cibim does with your information. The short version: everything you enter stays on
@@ -53,6 +53,8 @@ your browser.
 
 ### NurAI, the accountant (only if you set her up)
 
+**Not in the App Store version for now.** In the version on the App Store, NurAI's AI features and hearing Azerbaijani with AI are switched off: no API key can be added, and nothing is sent to an AI provider. Her page shows only what your iPhone works out itself. The rest of this section describes them for when they return.
+
 NurAI is an optional assistant that writes reports about your spending and answers questions about it. She works only
 after you paste in **your own** API key from Anthropic (Claude), OpenAI (ChatGPT) or Google (Gemini) and agree to what
 she sends. Then, each time you ask her something or she writes a report, Cibim sends a summary of your data straight
@@ -76,6 +78,8 @@ never in a backup. You can turn sending off, or
 remove the key, in Settings > NurAI at any time.
 
 ### Hearing Azerbaijani with AI (only if you turn it on)
+
+Not in the App Store version for now (see NurAI above).
 
 The iPhone's own speech recognition has no Azerbaijani. If you turn on **Hear Azerbaijani with AI** in Settings > NurAI
 and agree to what it sends, then each time you speak in Azerbaijani, to add an entry or to talk to NurAI, Cibim records what you say and sends
